@@ -282,4 +282,4 @@ The best flow of use as per our analysis is to first use the **“Manual Annotat
 
 When it comes to semi-automatic annotation mode, we suggest first retrieving the annotation from the **“Automatic Annotation mode”** then in **“Prediction revision mode”** selecting the first prediction set. While **“Predicted revision mode”** is active, shifting the tab to** “Label correction mode”** and correcting the attributes and classes simultaneously. Mark the windows which may need splitting. Once this round is over, deactivate **“Prediction revision mode”** and merge the windows in **“Label correction mode”**. 
 
-**NOTE: Be it in **“Manual Annotation Mode”** or **“Label correction mode”** or **“Prediction Revision Mode”**, one needs to verify the labels using the **“Verify Labels”** present in** “Manual Annotation Mode”** tab to activate the **“Save Work”** button.**
+**NOTE: Be it in **“Manual Annotation Mode”** or **“Label correction mode”** or **“Prediction Revision Mode”**, one needs to verify the labels using the **“Verify Labels”** present in **“Manual Annotation Mode”** tab to activate the **“Save Work”** button.**
