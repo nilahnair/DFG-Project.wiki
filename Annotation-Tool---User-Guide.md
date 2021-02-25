@@ -21,7 +21,7 @@
     + [**Label Correction Mode**](#--label-correction-mode--)
     + [**Automatic Annotation Mode**](#--automatic-annotation-mode--)
     + [**Prediction Revision Mode**](#--prediction-revision-mode--)
-  * [**BEST METHOD OF USE**](#--best-method-of-use--)
+  * [**BEST METHOD OF USE**](#best-method-of-use)
 
 ***
 
